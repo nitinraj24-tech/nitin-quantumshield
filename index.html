@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="hi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NITIN QuantumShield Pro | Gold v3.0 & BTC v2.0 AI Algo Suite</title>
+    <script src="https://tailwindcss.com"></script>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', 'Noto Sans Devanagari', sans-serif;
+            background-color: #070b14;
+            color: #e2e8f0;
+        }
+        .glass-card {
+            background: rgba(17, 25, 40, 0.75);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+        .glass-card:hover {
+            transform: translateY(-4px);
+            border-color: rgba(245, 158, 11, 0.4);
+        }
+        .gold-gradient {
+            background: linear-gradient(135deg, #fbbf24 0%, #d97706 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .emerald-gradient {
+            background: linear-gradient(135deg, #34d399 0%, #059669 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .hero-glow {
+            background: radial-gradient(circle at 50% 20%, rgba(245, 158, 11, 0.15) 0%, rgba(16, 185, 129, 0.08) 40%, rgba(7, 11, 20, 0) 70%);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-amber-500 selection:text-black">
+
+    <!-- Navbar -->
+    <nav class="sticky top-0 z-50 bg-[#070b14]/90 backdrop-blur-md border-b border-slate-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center gap-3">
+                    <img id="navLogo" src="logo.png" onerror="this.src='https://placeholder.com'" alt="NITIN Logo" class="h-10 w-10 rounded-full border-2 border-amber-400 object-cover">
+                    <div>
+                        <span class="font-extrabold text-lg tracking-wider text-white">NITIN <span class="text-amber-400">QUANTUMSHIELD</span></span>
+                        <span class="block text-[10px] uppercase tracking-widest text-emerald-400 font-semibold">AI Algo • Zero-Loss Engine</span>
+                    </div>
+                </div>
+                <div class="hidden md:flex space-x-6 text-sm font-medium text-slate-300">
+                    <a href="#engines" class="hover:text-amber-400 transition">Dual Engines</a>
+                    <a href="#logic" class="hover:text-amber-400 transition">Trade Logic</a>
+                    <a href="#schedule" class="hover:text-amber-400 transition">IST Schedule</a>
+                    <a href="#risk" class="hover:text-amber-400 transition">Lot Scaling</a>
+                    <a href="#pricing" class="hover:text-amber-400 transition">Pricing</a>
+                    <a href="#support" class="hover:text-amber-400 transition">Payment & QR</a>
+                </div>
+                <a href="https://wa.me" target="_blank" class="bg-emerald-600 hover:bg-emerald-500 text-white text-xs sm:text-sm font-bold px-4 py-2 rounded-lg shadow-lg shadow-emerald-600/20 transition">
+                    WhatsApp Support
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Live Image Customizer Bar -->
+    <div class="bg-slate-900/90 border-b border-amber-500/30 py-2 px-4 text-xs text-slate-300">
+        <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+            <span class="text-amber-400 font-semibold">⚙️ लाइव इमेज प्रीव्यू (अपने कंप्यूटर से फ़ोटो चुनें या फ़ोल्डर में सेव करें):</span>
+            <div class="flex flex-wrap gap-3">
+                <label class="cursor-pointer bg-slate-800 px-2 py-1 rounded hover:bg-slate-700">1. Logo <input type="file" accept="image/*" class="hidden" onchange="loadImg(event, ['navLogo', 'heroLogo'])"></label>
+                <label class="cursor-pointer bg-slate-800 px-2 py-1 rounded hover:bg-slate-700">2. WhatsApp QR <input type="file" accept="image/*" class="hidden" onchange="loadImg(event, ['waQr'])"></label>
+                <label class="cursor-pointer bg-slate-800 px-2 py-1 rounded hover:bg-slate-700">3. Telegram QR <input type="file" accept="image/*" class="hidden" onchange="loadImg(event, ['tgQr'])"></label>
+                <label class="cursor-pointer bg-slate-800 px-2 py-1 rounded hover:bg-slate-700">4. GPay QR <input type="file" accept="image/*" class="hidden" onchange="loadImg(event, ['gpayQr'])"></label>
+                <label class="cursor-pointer bg-slate-800 px-2 py-1 rounded hover:bg-slate-700">5. PhonePe QR <input type="file" accept="image/*" class="hidden" onchange="loadImg(event, ['phonepeQr'])"></label>
+            </div>
+        </div>
+    </div>
+    <!-- Hero Section -->
+    <section class="relative hero-glow pt-14 pb-20 px-4 sm:px-6 lg:px-8 border-b border-slate-800/60">
+        <div class="max-w-7xl mx-auto text-center">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-300 text-xs font-semibold mb-6">
+                <span>100% REAL-TICK VERIFIED SUITE</span> • <span>GOLD v3.0 & BTC v2.0</span>
+            </div>
+            
+            <div class="flex justify-center mb-6">
+                <img id="heroLogo" src="logo.png" onerror="this.src='https://placeholder.com'" alt="NITIN QuantumShield Pro" class="h-28 w-28 rounded-full border-4 border-amber-400/80 shadow-2xl shadow-amber-500/20 object-cover">
+            </div>
+
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight mb-4">
+                NITIN <span class="gold-gradient">QUANTUMSHIELD PRO</span> SUITE
+            </h1>
+            <p class="max-w-3xl mx-auto text-base sm:text-lg text-slate-300 leading-relaxed mb-8">
+                <strong>Gold (XAUUSD Fusion v3.0)</strong> और <strong>Bitcoin (BTCUSD Fusion v2.0)</strong> के लिए समर्पित 100% Real-Tick सत्यापित एल्गो इंजन। Daily VWAP दिशा फ़िल्टर, 3-Candle Streak Runner और Zero-Loss Shield तकनीक आपकी पूंजी को सुरक्षित रखते हुए बड़ी रैलियों को कैप्चर करती है।
+            </p>
+
+            <div class="flex flex-wrap justify-center gap-4 mb-10">
+                <a href="#pricing" class="bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-slate-950 font-extrabold px-8 py-3.5 rounded-xl shadow-lg shadow-amber-500/25 transition">
+                    लाइसेंस प्लान्स देखें
+                </a>
+                <a href="#install" class="bg-slate-800 hover:bg-slate-700 border border-slate-700 text-white font-bold px-8 py-3.5 rounded-xl transition">
+                    MT5 इंस्टॉलेशन गाइड
+                </a>
+            </div>
+
+            <div class="text-xs sm:text-sm text-slate-400">
+                System Architect & Developer: <strong class="text-white">NITIN RAJ VERMA</strong> • Kashi Bazar, Chapra, Bihar - 841301 • Telegram: <strong class="text-sky-400">@nitinverma24</strong>
+            </div>
+        </div>
+    </section>
+
+    <!-- Verified Backtest Performance -->
+    <section id="engines" class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-extrabold text-white mb-2">100% रियल-टिक सत्यापित <span class="gold-gradient">Dual-Fusion इंजन</span></h2>
+            <p class="text-slate-400 text-sm">Exness (GMT+0), Bybit, XM और IC Markets ऑटो-डिटेक्शन व मोबाइल MT5 सिंक HUD के साथ</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8">
+            <!-- Gold Card -->
+            <div class="glass-card rounded-2xl p-6 sm:p-8 border-t-4 border-t-amber-400">
+                <div class="flex justify-between items-start mb-4">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-amber-400">8.93 Cr Real Ticks Verified</span>
+                        <h3 class="text-2xl font-extrabold text-white mt-1">🏆 XAUUSD Gold Fusion v3.0</h3>
+                    </div>
+                    <span class="bg-amber-500/20 text-amber-300 font-extrabold px-3 py-1 rounded-lg text-sm">+120.05%</span>
+                </div>
+                <p class="text-sm text-slate-300 mb-6">
+                    Daily VWAP + H1 21/50 EMA कन्फ़र्मेशन, 1D/5D Liquidity Sweep और 3-Candle Streak Runner के साथ <strong>0.70R Zero-Loss Shield</strong> व M15 21 EMA तक <strong>$77.55</strong> जैसी मेगा रैली होल्ड करता है।
+                </p>
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-center">
+                    <div class="bg-slate-900/90 p-3 rounded-xl border border-slate-800">
+                        <div class="text-amber-400 font-extrabold text-lg">+$240.11</div>
+                        <div class="text-[11px] text-slate-400">Net Profit ($200)</div>
+                    </div>
+                    <div class="bg-slate-900/90 p-3 rounded-xl border border-slate-800">
+                        <div class="text-white font-extrabold text-lg">60.78%</div>
+                        <div class="text-[11px] text-slate-400">Win Rate</div>
+                    </div>
+                    <div class="bg-slate-900/90 p-3 rounded-xl border border-slate-800">
+                        <div class="text-emerald-400 font-extrabold text-lg">$77.55</div>
+                        <div class="text-[11px] text-slate-400">Largest Rally</div>
+                    </div>
+                    <div class="bg-slate-900/90 p-3 rounded-xl border border-slate-800">
+                        <div class="text-white font-extrabold text-lg">14.39</div>
+                        <div class="text-[11px] text-slate-400">Sharpe (1.41 PF)</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BTC Card -->
+            <div class="glass-card rounded-2xl p-6 sm:p-8 border-t-4 border-t-emerald-400">
+                <div class="flex justify-between items-start mb-4">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">3.77 Cr Real Ticks • 24/7 Active</span>
+                        <h3 class="text-2xl font-extrabold text-white mt-1">🚀 BTCUSD Fusion v2.0</h3>
+                    </div>
+                    <span class="bg-emerald-500/20 text-emerald-300 font-extrabold px-3 py-1 rounded-lg text-sm">+125.66%</span>
+                </div>
+                <p class="text-sm text-slate-300 mb-6">
+                    Daily VWAP + <strong>82% Peak Profit Ratchet</strong> के साथ 24/7 क्रिप्टो रैलियों को निचोड़ता है। प्रॉफ़िट होने पर 6 से बढ़कर 10 ट्रेड्स अनलॉक होते हैं, तथा मंगलवार व बुधवार पूरी तरह सुरक्षित रहते हैं।
+                </p>
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-center">
+                    <div class="bg-slate-900/90 p-3 rounded-xl border border-slate-800">
+                        <div class="text-emerald-400 font-extrabold text-lg">+$251.33</div>
+                        <div class="text-[11px] text-slate-400">Net Profit ($200)</div>
+                    </div>
+                    <div class="bg-slate-900/90 p-3 rounded-xl border border-slate-800">
+                        <div class="text-white font-extrabold text-lg">59.81%</div>
+                        <div class="text-[11px] text-slate-400">Win Rate</div>
+                    </div>
+                    <div class="bg-slate-900/90 p-3 rounded-xl border border-slate-800">
+                        <div class="text-amber-400 font-extrabold text-lg">$22.86</div>
+                        <div class="text-[11px] text-slate-400">Largest Rally</div>
+                    </div>
+                    <div class="bg-slate-900/90 p-3 rounded-xl border border-slate-800">
+                        <div class="text-white font-extrabold text-lg">3.26</div>
+                        <div class="text-[11px] text-slate-400">Rec. Factor (1.36 PF)</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- 4-in-1 Trade Logic & Scoring -->
+    <section id="logic" class="py-16 px-4 sm:px-6 lg:px-8 bg-slate-900/40 border-y border-slate-800/80">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-extrabold text-white mb-2">4-in-1 <span class="emerald-gradient">Fusion एंट्री रणनीतियाँ</span> व सुरक्षा</h2>
+                <p class="text-slate-400 text-sm">Zero-Lag Daily VWAP, H1 21/50 EMA अलाइनमेंट और 1D + 5D मल्टी-डे प्रोबेबिलिटी स्कोरिंग</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+                <div class="glass-card p-5 rounded-xl">
+                    <div class="text-amber-400 font-bold text-xs mb-1">STRATEGY A</div>
+                    <h4 class="font-bold text-white text-base mb-2">1D/5D लिक्विडिटी स्वीप</h4>
+                    <p class="text-xs text-slate-300 leading-relaxed">PrevDayLow या 5-Day Low को स्वीप कर ऊपर क्लोज़ होने और 1.1x+ रिजेक्शन विक बनने पर रिवर्सल एंट्री।</p>
+                </div>
+                <div class="glass-card p-5 rounded-xl">
+                    <div class="text-emerald-400 font-bold text-xs mb-1">STRATEGY B</div>
+                    <h4 class="font-bold text-white text-base mb-2">3-कैंडल स्ट्रीक रनर</h4>
+                    <p class="text-xs text-slate-300 leading-relaxed">1.60x M5 ATR इम्पल्स या लगातार 3 मज़बूत कैंडल्स VWAP और Today Open की दिशा में बनने पर Endless Runner एंट्री।</p>
+                </div>
+                <div class="glass-card p-5 rounded-xl">
+                    <div class="text-sky-400 font-bold text-xs mb-1">STRATEGY C</div>
+                    <h4 class="font-bold text-white text-base mb-2">VWAP + EMA ट्रेंड</h4>
+                    <p class="text-xs text-slate-300 leading-relaxed">M5 ADX >= 21 (Gold) या >= 24 (BTC) के साथ H1 21/50 EMA और M15 21 EMA पुलबैक कंटीन्यूएशन।</p>
+                </div>
+                <div class="glass-card p-5 rounded-xl">
+                    <div class="text-purple-400 font-bold text-xs mb-1">STRATEGY D (GOLD ONLY)</div>
+                    <h4 class="font-bold text-white text-base mb-2">रेंजबाउंड स्कैल्पर</h4>
+                    <p class="text-xs text-slate-300 leading-relaxed">साइडवेज़ मार्केट (ADX < 21) में Bollinger Band रिजेक्शन और RSI <= 40 / >= 60 पर सटीक स्कैल्पिंग।</p>
+                </div>
+            </div>
+
+            <!-- Probability Scoring -->
+            <div class="glass-card rounded-2xl p-6">
+                <h3 class="text-lg font-bold text-white mb-4">📊 मल्टी-डे प्रोबेबिलिटी स्कोरिंग (Gold >= 57% | BTC >= 61%)</h3>
+                <div class="grid grid-cols-2 sm:grid-cols-5 gap-4 text-center text-xs">
+                    <div class="bg-slate-950/80 p-3 rounded-lg border border-slate-800">
+                        <div class="text-amber-400 font-extrabold text-base">25%</div>
+                        <div class="text-slate-300 mt-1">कैंडल विक रिजेक्शन</div>
+                    </div>
+                    <div class="bg-slate-950/80 p-3 rounded-lg border border-slate-800">
+                        <div class="text-amber-400 font-extrabold text-base">25%</div>
+                        <div class="text-slate-300 mt-1">बॉडी मोमेंटम</div>
+                    </div>
+                    <div class="bg-slate-950/80 p-3 rounded-lg border border-slate-800">
+                        <div class="text-emerald-400 font-extrabold text-base">20%</div>
+                        <div class="text-slate-300 mt-1">डेली रेंज पोजीशन</div>
+                    </div>
+                    <div class="bg-slate-950/80 p-3 rounded-lg border border-slate-800">
+                        <div class="text-sky-400 font-extrabold text-base">15%</div>
+                        <div class="text-slate-300 mt-1">Today Open बायस</div>
+                    </div>
+                    <div class="bg-slate-950/80 p-3 rounded-lg border border-slate-800 col-span-2 sm:col-span-1">
+                        <div class="text-purple-400 font-extrabold text-base">15%</div>
+                        <div class="text-slate-300 mt-1">5-Day ट्रेंड बायस</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- IST Schedule & Weekdays -->
+    <section id="schedule" class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="text-center mb-10">
+            <h2 class="text-3xl font-extrabold text-white mb-2">⏰ मास्टर <span class="gold-gradient">IST टाइम और वीकडे</span> शेड्यूल</h2>
+            <p class="text-slate-400 text-sm">कब Gold Fusion v3.0 और कब BTC Fusion v2.0 चलाएं — अधिकतम मुनाफ़े का टाइमटेबल</p>
+        </div>
+
+        <div class="grid lg:grid-cols-2 gap-8">
+            <div class="glass-card rounded-2xl overflow-hidden">
+                <div class="bg-slate-800/80 px-6 py-4 font-bold text-white text-sm">दिन के अनुसार सबसे मुनाफ़े वाला समय (IST)</div>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left text-xs sm:text-sm">
+                        <thead class="bg-slate-900/90 text-slate-400 border-b border-slate-800">
+                            <tr>
+                                <th class="p-3.5">समय (IST)</th>
+                                <th class="p-3.5">सक्रिय सिस्टम</th>
+                                <th class="p-3.5">रणनीति</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-800/70">
+                            <tr>
+                                <td class="p-3.5 font-semibold text-white">03:30 AM – 08:30 AM</td>
+                                <td class="p-3.5 text-emerald-400 font-bold">BTC FUSION v2.0</td>
+                                <td class="p-3.5 text-slate-300">एशियन सेशन क्लीन VWAP मूव्स</td>
+                            </tr>
+                            <tr class="bg-red-950/20">
+                                <td class="p-3.5 font-semibold text-red-300">01:30 PM – 03:30 PM</td>
+                                <td class="p-3.5 text-red-400 font-bold">AVOID / REST</td>
+                                <td class="p-3.5 text-slate-400">फेक ब्रेकआउट और SL हंटिंग से बचाव</td>
+                            </tr>
+                            <tr class="bg-amber-950/20">
+                                <td class="p-3.5 font-semibold text-amber-300">03:30 PM – 09:30 PM</td>
+                                <td class="p-3.5 text-amber-400 font-bold">GOLD FUSION v3.0</td>
+                                <td class="p-3.5 text-slate-200">जैकपॉट सेशन (7:30–9:30 PM मेगा रैली)</td>
+                            </tr>
+                            <tr>
+                                <td class="p-3.5 font-semibold text-white">09:30 PM – 03:30 AM</td>
+                                <td class="p-3.5 text-emerald-400 font-bold">BTC FUSION v2.0</td>
+                                <td class="p-3.5 text-slate-300">US क्लोज़ और लेट-नाइट क्रिप्टो वॉल्यूम</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="glass-card rounded-2xl overflow-hidden">
+                <div class="bg-slate-800/80 px-6 py-4 font-bold text-white text-sm">सप्ताह के दिनों का सुरक्षा कैलेंडर</div>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left text-xs sm:text-sm">
+                        <thead class="bg-slate-900/90 text-slate-400 border-b border-slate-800">
+                            <tr>
+                                <th class="p-3">दिन</th>
+                                <th class="p-3">Gold v3.0</th>
+                                <th class="p-3">BTC v2.0</th>
+                                <th class="p-3">एक्शन प्लान</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-800/70">
+                            <tr>
+                                <td class="p-3 font-semibold text-white">सोमवार (Mon)</td>
+                                <td class="p-3 text-amber-400">6:00 PM के बाद</td>
+                                <td class="p-3 text-emerald-400">पूरा दिन चालू</td>
+                                <td class="p-3 text-slate-300">शाम 6 बजे तक BTC, फिर Gold ऑन</td>
+                            </tr>
+                            <tr class="bg-red-950/20">
+                                <td class="p-3 font-semibold text-red-400">मंगलवार (Tue)</td>
+                                <td class="p-3 text-red-400 font-bold">100% बंद</td>
+                                <td class="p-3 text-red-400 font-bold">100% बंद</td>
+                                <td class="p-3 text-slate-300">नो-ट्रेड डे (रिवर्सल ट्रैप सुरक्षा)</td>
+                            </tr>
+                            <tr>
+                                <td class="p-3 font-semibold text-white">बुधवार (Wed)</td>
+                                <td class="p-3 text-amber-400 font-bold">जैकपॉट दिन</td>
+                                <td class="p-3 text-red-400">100% बंद</td>
+                                <td class="p-3 text-slate-300">पूरा फोकस Gold v3.0 पर रखें</td>
+                            </tr>
+                            <tr>
+                                <td class="p-3 font-semibold text-white">गुरु - शुक्र</td>
+                                <td class="p-3 text-emerald-400">चालू (Fri 8:30 PM)</td>
+                                <td class="p-3 text-emerald-400">जैकपॉट (BTC)</td>
+                                <td class="p-3 text-slate-300">शुक्रवार को BTC में बंपर रैली</td>
+                            </tr>
+                            <tr>
+                                <td class="p-3 font-semibold text-white">शनि - रवि</td>
+                                <td class="p-3 text-slate-500">मार्केट बंद</td>
+                                <td class="p-3 text-emerald-400 font-bold">24/7 चालू</td>
+---
+
+### Part 4: लॉट स्केलिंग, MT5 इंस्टॉलेशन गाइड और लाइसेंस प्लान्स (Risk, Install & Pricing)
+*(इसे Part 3 के ठीक नीचे पेस्ट करें)*
+
+```html
+    <!-- Risk Scaling & Installation -->
+    <section id="risk" class="py-16 px-4 sm:px-6 lg:px-8 bg-slate-900/40 border-y border-slate-800/80">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-10">
+            <div>
+                <h3 class="text-2xl font-extrabold text-white mb-4">🛡️ स्मार्ट बैलेंस रिस्क व लॉट स्केलिंग</h3>
+                <div class="glass-card rounded-2xl overflow-hidden mb-4">
+                    <table class="w-full text-left text-xs sm:text-sm">
+                        <thead class="bg-slate-800 text-amber-400">
+                            <tr>
+                                <th class="p-3.5">अकाउंट बैलेंस</th>
+                                <th class="p-3.5">Gold लॉट</th>
+                                <th class="p-3.5">BTC लॉट</th>
+                                <th class="p-3.5">मैक्स लॉस कैप</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-800">
+                            <tr>
+                                <td class="p-3.5 font-bold text-white">$200 से $500 तक</td>
+                                <td class="p-3.5 text-slate-200">0.01 Lot</td>
+                                <td class="p-3.5 text-slate-200">0.01 Lot</td>
+                                <td class="p-3.5 text-emerald-400 font-bold">$10.00 / ट्रेड</td>
+                            </tr>
+                            <tr>
+                                <td class="p-3.5 font-bold text-white">$501 से $1,000 तक</td>
+                                <td class="p-3.5 text-slate-200">0.02 Lot</td>
+                                <td class="p-3.5 text-slate-200">0.02 Lot</td>
+                                <td class="p-3.5 text-emerald-400 font-bold">$20.00 / ट्रेड</td>
+                            </tr>
+                            <tr>
+                                <td class="p-3.5 font-bold text-white">$1,000 से ऊपर</td>
+                                <td class="p-3.5 text-slate-200">+0.01 / $500</td>
+                                <td class="p-3.5 text-slate-200">+0.01 / $500</td>
+                                <td class="p-3.5 text-emerald-400 font-bold">+$10.00 / $500</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="text-xs text-slate-400">* मैनुअल लॉट और मैक्स लॉस सेट करने के लिए Inputs में <code class="text-amber-400">AutoScaleByBalance</code> को <code class="text-amber-400">false</code> करें। 24/7 बिना रुकावट ट्रेलिंग के लिए <strong>Windows VPS</strong> अनुशंसित है।</p>
+            </div>
+
+            <div id="install">
+                <h3 class="text-2xl font-extrabold text-white mb-4">⚙️ MT5 में इंस्टॉल करने के 6 अनिवार्य स्टेप्स</h3>
+                <div class="glass-card rounded-2xl p-6 space-y-3 text-xs sm:text-sm text-slate-300">
+                    <div><strong class="text-amber-400">Step 1:</strong> MT5 खोलें → <em>File → Open Data Folder → MQL5 → Experts</em> में अपनी <code class="text-white">.ex5</code> फ़ाइल पेस्ट करें।</div>
+                    <div><strong class="text-amber-400">Step 2:</strong> Navigator (<kbd class="bg-slate-800 px-1.5 py-0.5 rounded">Ctrl + N</kbd>) में Expert Advisors पर राइट-क्लिक करके <strong>Refresh</strong> दबाएं।</div>
+                    <div><strong class="text-amber-400">Step 3:</strong> <strong>XAUUSD</strong> (Gold) या <strong>BTCUSD/BTCUSDT</strong> चार्ट खोलें और टाइमफ्रेम <strong>M5</strong> रखें।</div>
+                    <div><strong class="text-amber-400">Step 4:</strong> ऊपर टूलबार में <strong>Algo Trading</strong> बटन को दबाकर हरा (ON) रखें।</div>
+                    <div><strong class="text-amber-400">Step 5:</strong> Inputs में अपना <code class="text-emerald-400">Enter_MT5_Account_No</code> डालें, Common में <em>Allow Algo Trading</em> टिक करें और OK दबाएं।</div>
+                    <div class="p-3 bg-emerald-950/40 border border-emerald-500/30 rounded-lg text-emerald-200">
+                        <strong>Step 6 (अनिवार्य वेरिफिकेशन):</strong> चार्ट पर EA लगाने के बाद डैशबोर्ड का स्क्रीनशॉट लेकर WhatsApp या Telegram पर भेजें।
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- License Plans & Pricing -->
+    <section id="pricing" class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-extrabold text-white mb-2">💎 लाइसेंस प्लान्स एवं <span class="gold-gradient">प्रॉफ़िट-शेयरिंग मॉडल</span></h2>
+            <p class="text-slate-400 text-sm">High-Water Mark नियम: प्रॉफ़िट शेयरिंग केवल नए शुद्ध मुनाफ़े (Net New Profit) पर लागू होगी।</p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="glass-card rounded-2xl p-6 flex flex-col justify-between">
+                <div>
+                    <span class="text-xs font-bold text-slate-400 uppercase">30 Days License</span>
+                    <h3 class="text-xl font-bold text-white mt-1">1 Account (Single EA)</h3>
+                    <div class="my-4">
+                        <span class="text-3xl font-extrabold text-white">₹2,999</span>
+                        <span class="text-sm text-slate-400"> / $59</span>
+                    </div>
+                    <ul class="space-y-2 text-xs text-slate-300 mb-6">
+                        <li>✓ Gold या BTC में से कोई 1 EA</li>
+                        <li>✓ <strong>15% Net Profit</strong> Share</li>
+                        <li>✓ 24/7 WhatsApp & Telegram सपोर्ट</li>
+                    </ul>
+                </div>
+                <a href="#support" class="block text-center bg-slate-800 hover:bg-slate-700 text-white font-bold py-2.5 rounded-xl text-sm transition">प्लान चुनें</a>
+            </div>
+
+            <div class="glass-card rounded-2xl p-6 flex flex-col justify-between border-2 border-amber-400 relative">
+                <span class="absolute -top-3 right-4 bg-amber-400 text-slate-950 text-[10px] font-extrabold px-3 py-0.5 rounded-full uppercase">Most Popular</span>
+                <div>
+                    <span class="text-xs font-bold text-amber-400 uppercase">30 Days Combo</span>
+                    <h3 class="text-xl font-bold text-white mt-1">1 Account (Gold + BTC)</h3>
+                    <div class="my-4">
+                        <span class="text-3xl font-extrabold text-amber-400">₹4,499</span>
+                        <span class="text-sm text-slate-400"> / $85</span>
+                    </div>
+                    <ul class="space-y-2 text-xs text-slate-300 mb-6">
+                        <li>✓ Gold v3.0 + BTC v2.0 दोनों एक अकाउंट पर</li>
+                        <li>✓ <strong>15% Net Profit</strong> Share</li>
+                        <li>✓ ऑटो रिस्क गार्ड व मोबाइल सिंक HUD</li>
+                    </ul>
+                </div>
+                <a href="#support" class="block text-center bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold py-2.5 rounded-xl text-sm transition">अभी एक्टिवेट करें</a>
+            </div>
+
+            <div class="glass-card rounded-2xl p-6 flex flex-col justify-between">
+                <div>
+                    <span class="text-xs font-bold text-emerald-400 uppercase">Save 20%</span>
+                    <h3 class="text-xl font-bold text-white mt-1">5 Accounts Pro Pack</h3>
+                    <div class="my-4">
+                        <span class="text-3xl font-extrabold text-white">₹11,999</span>
+                        <span class="text-sm text-slate-400"> / $229</span>
+                    </div>
+                    <ul class="space-y-2 text-xs text-slate-300 mb-6">
+                        <li>✓ 5 अलग-अलग MT5 अकाउंट्स लाइसेंस</li>
+                        <li>✓ <strong>15% Net Profit</strong> Share</li>
+                        <li>✓ प्राथमिकता टेक्निकल सेटअप सपोर्ट</li>
+                    </ul>
+                </div>
+                <a href="#support" class="block text-center bg-slate-800 hover:bg-slate-700 text-white font-bold py-2.5 rounded-xl text-sm transition">प्लान चुनें</a>
+            </div>
+
+            <div class="glass-card rounded-2xl p-6 flex flex-col justify-between">
+                <div>
+                    <span class="text-xs font-bold text-purple-400 uppercase">Enterprise / IB</span>
+                    <h3 class="text-xl font-bold text-white mt-1">10 / 50 / 100 VIP Pack</h3>
+                    <div class="my-4">
+                        <span class="text-3xl font-extrabold text-white">₹19,999+</span>
+                        <span class="text-sm text-slate-400"> / $399+</span>
+                    </div>
+                    <ul class="space-y-2 text-xs text-slate-300 mb-6">
+                        <li>✓ व्हाइट-लेबल ब्रांडिंग विकल्प</li>
+                        <li>✓ Custom / 30% Zero-Upfront मॉडल</li>
+                        <li>✓ कस्टम स्ट्रेटेजी डेवलपमेंट</li>
+                    </ul>
+                </div>
+                <a href="https://wa.me/919229551369" target="_blank" class="block text-center bg-slate-800 hover:bg-slate-700 text-white font-bold py-2.5 rounded-xl text-sm transition">संपर्क करें</a>
+            </div>
+        </div>
+
+        <div class="mt-6 text-center text-xs text-slate-400">
+            <strong>सद्भावना छूट (Negotiable Policy):</strong> अच्छे व्यावसायिक संबंधों और लॉन्ग-टर्म पार्टनरशिप के लिए लाइसेंस फ़ीस व कमीशन आपसी सहमति से नेगोशिएबल हैं।
+        </div>
+    </section>
+    <!-- Payment & Support QR Codes -->
+    <section id="support" class="py-16 px-4 sm:px-6 lg:px-8 bg-slate-900/60 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl font-extrabold text-white mb-2">💳 आधिकारिक पेमेंट एवं <span class="emerald-gradient">24/7 लाइव सपोर्ट</span></h2>
+                <p class="text-slate-300 text-sm">UPI ID: <strong class="text-amber-400 select-all">nitinraj27-8@okaxis</strong> | Name: <strong>NITIN RAJ VERMA</strong></p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 text-center">
+                <div class="glass-card p-5 rounded-2xl">
+                    <img id="waQr" src="whatsapp_qr.png" onerror="this.src='https://placeholder.com'" alt="WhatsApp QR" class="w-40 h-40 mx-auto rounded-xl bg-white p-2 object-contain mb-3">
+                    <h4 class="font-bold text-emerald-400 text-sm">WHATSAPP BUSINESS</h4>
+                    <p class="text-xs text-white font-semibold mt-1">+91 9229551369</p>
+                </div>
+
+                <div class="glass-card p-5 rounded-2xl">
+                    <img id="tgQr" src="telegram_qr.png" onerror="this.src='https://placeholder.com'" alt="Telegram QR" class="w-40 h-40 mx-auto rounded-xl bg-white p-2 object-contain mb-3">
+                    <h4 class="font-bold text-sky-400 text-sm">TELEGRAM SUPPORT</h4>
+                    <p class="text-xs text-white font-semibold mt-1">@nitinverma24</p>
+                </div>
+
+                <div class="glass-card p-5 rounded-2xl">
+                    <img id="gpayQr" src="gpay_qr.png" onerror="this.src='https://placeholder.com'" alt="Google Pay QR" class="w-40 h-40 mx-auto rounded-xl bg-white p-2 object-contain mb-3">
+                    <h4 class="font-bold text-amber-400 text-sm">GOOGLE PAY QR</h4>
+                    <p class="text-xs text-slate-300 mt-1">Scan with Any UPI App</p>
+                </div>
+
+                <div class="glass-card p-5 rounded-2xl">
+                    <img id="phonepeQr" src="phonepe_qr.png" onerror="this.src='https://placeholder.com'" alt="PhonePe QR" class="w-40 h-40 mx-auto rounded-xl bg-white p-2 object-contain mb-3">
+                    <h4 class="font-bold text-purple-400 text-sm">PHONEPE QR</h4>
+                    <p class="text-xs text-slate-300 mt-1">Instant License Renewal</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Legal Disclaimer & Footer -->
+    <footer class="bg-[#05080f] py-12 px-4 sm:px-6 lg:px-8 border-t border-slate-800/80 text-xs text-slate-400">
+        <div class="max-w-7xl mx-auto space-y-4">
+            <div class="p-4 rounded-xl bg-slate-900/80 border border-slate-800 leading-relaxed">
+                <p class="mb-2"><strong class="text-amber-400">▲ महत्वपूर्ण रिस्क डिस्क्लेमर (IMPORTANT RISK DISCLAIMER):</strong> फ़ॉरेक्स (Forex), गोल्ड (XAUUSD) और क्रिप्टो मार्केट में ट्रेडिंग अत्यधिक जोखिम भरा है (Trading involves high financial risk)। यह सॉफ्टवेयर (NITIN QuantumShield Pro Suite) केवल शैक्षणिक और तकनीकी सहायता (Educational & Automation Tool) के लिए प्रदान किया गया है। पिछला बैकटेस्ट प्रदर्शन भविष्य के मुनाफ़े की गारंटी नहीं देता है। किसी भी वित्तीय लाभ या हानि के लिए डेवलपर जिम्मेदार नहीं होंगे—कृपया सभी ट्रेडिंग निर्णय स्वयं अपने विवेक और जोखिम पर लें।</p>
+                <p><strong class="text-red-400">⚖ LEGAL COMPLIANCE NOTICE (INDIA):</strong> Unauthorized Forex trading is illegal in India under FEMA / RBI guidelines, and the developer does not endorse or promote any illegal Forex trading activity. Please trade strictly on authorized or FIU-registered brokers/platforms only. (भारत में अनधिकृत फॉरेक्स ट्रेडिंग अवैध है और डेवलपर इसका समर्थन नहीं करते—कृपया केवल अधिकृत या FIU-पंजीकृत ब्रोकर्स पर ही ट्रेड करें।)</p>
+            </div>
+            <div class="flex flex-col sm:flex-row justify-between items-center pt-4 text-slate-500">
+                <div>© 2026 NITIN QuantumShield Pro • System Architect: Nitin Raj Verma, Chapra, Bihar (841301) • All Rights Reserved.</div>
+                <div class="mt-2 sm:mt-0">WhatsApp: +91 9229551369 | Telegram: @nitinverma24</div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function loadImg(event, targetIds) {
+            const file = event.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                targetIds.forEach(id => {
+                    const el = document.getElementById(id);
+                    if (el) el.src = e.target.result;
+                });
+            };
+            reader.readAsDataURL(file);
+        }
+    </script>
+</body>
+</html>

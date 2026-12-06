@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>NITIN QuantumShield Pro - Telegram & WhatsApp DP</title>
+<style>
+  body {
+    background: #02040a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+  }
+  .avatar-box {
+    width: 460px;
+    height: 460px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 30% 25%, #1e1b4b 0%, #0f172a 55%, #060913 100%);
+    border: 6px solid #f59e0b;
+    box-shadow: 0 0 40px rgba(245, 158, 11, 0.35), inset 0 0 35px rgba(52, 211, 153, 0.2);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .ring-inner {
+    position: absolute;
+    width: 428px;
+    height: 428px;
+    border-radius: 50%;
+    border: 1.5px dashed rgba(52, 211, 153, 0.45);
+    pointer-events: none;
+  }
+  .shield-svg {
+    width: 135px;
+    height: 145px;
+    margin-bottom: 8px;
+    filter: drop-shadow(0 6px 16px rgba(251, 191, 36, 0.45));
+  }
+  .brand-top {
+    font-family: Consolas, monospace;
+    font-size: 36px;
+    font-weight: 900;
+    letter-spacing: 6px;
+    color: #fbbf24;
+    margin: 0;
+    text-shadow: 0 2px 10px rgba(251, 191, 36, 0.4);
+  }
+  .brand-sub {
+    font-size: 16px;
+    font-weight: 800;
+    letter-spacing: 2.5px;
+    color: #ffffff;
+    margin: 4px 0 10px 0;
+  }
+  .pill {
+    background: rgba(6, 78, 59, 0.85);
+    border: 1.5px solid #34d399;
+    color: #6ee7b7;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    padding: 5px 14px;
+    border-radius: 20px;
+  }
+</style>
+</head>
+<body>
+
+  <div class="avatar-box">
+    <div class="ring-inner"></div>
+
+    <!-- Custom Metallic Gold & Emerald Shield Emblem -->
+    <svg class="shield-svg" viewBox="0 0 120 130" xmlns="http://w3.org">
+      <defs>
+        <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#fef08a"/>
+          <stop offset="50%" stop-color="#f59e0b"/>
+          <stop offset="100%" stop-color="#b45309"/>
+        </linearGradient>
+        <linearGradient id="emeraldGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#059669"/>
+          <stop offset="100%" stop-color="#34d399"/>
+        </linearGradient>
+      </defs>
+      <!-- Outer Shield -->
+      <path d="M60 6 L110 26 V64 C110 96 86 116 60 125 C34 116 10 96 10 64 V26 Z"
+            fill="#090d16" stroke="url(#goldGrad)" stroke-width="5"/>
+      <!-- Inner Shield Accent -->
+      <path d="M60 16 L100 32 V63 C100 89 80 106 60 114 C40 106 20 89 20 63 V32 Z"
+            fill="none" stroke="url(#emeraldGrad)" stroke-width="2" opacity="0.75"/>
+      <!-- Glowing Monogram N -->
+      <path d="M40 84 V44 L80 84 V44" fill="none" stroke="url(#goldGrad)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Bullish Arrow Accent -->
+      <path d="M35 95 L56 76 L68 85 L88 62" fill="none" stroke="#34d399" stroke-width="3.5" stroke-linecap="round"/>
+    </svg>
+
+    <div class="brand-top">NITIN</div>
+    <div class="brand-sub">QUANTUMSHIELD PRO</div>
+    <div class="pill">AI ALGO • ZERO-LOSS ENGINE</div>
+  </div>
+
+</body>
+</html>
